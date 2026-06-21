@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FROST — Arctic Winter Fashion</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fjalla+One&family=Cabin:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Snowfall Canvas -->
+    <canvas id="snowCanvas"></canvas>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">FROST</a>
+            <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#featured">Featured</a></li>
+                <li><a href="#products">Shop</a></li>
+                <li><a href="#about">Story</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="cart-icon" id="cartIcon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+                <span class="cart-count" id="cartCount">0</span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-video-wrapper">
+            <video autoplay muted loop playsinline class="hero-video">
+                <source src="https://videos.pexels.com/video-files/4434200/4434200-sd_640_360_25fps.mp4" type="video/mp4">
+            </video>
+            <div class="hero-overlay"></div>
+            <div class="frost-border"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-badge animate-on-scroll">❄ Winter 2026 Collection</div>
+            <h1 class="hero-title animate-on-scroll">Embrace the <span class="ice-text">Cold</span></h1>
+            <p class="hero-subtitle animate-on-scroll">Premium cold-weather fashion engineered for extreme elegance. Stay warm. Stay bold. Stay FROST.</p>
+            <a href="#products" class="hero-btn frost-shimmer">Shop Winter</a>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- Featured Banner -->
+    <section class="featured-section" id="featured">
+        <div class="container">
+            <div class="ice-line"></div>
+            <h2 class="section-title animate-on-scroll">Winter <span class="ice-text">Essentials</span></h2>
+            <p class="section-desc animate-on-scroll">Engineered for the coldest days, designed for the warmest style</p>
+            <div class="featured-grid">
+                <div class="featured-card animate-on-scroll" style="--delay: 0.1s">
+                    <div class="featured-img" style="background: linear-gradient(135deg, #B0E0E6, #005F73)"></div>
+                    <h3>Arctic Layer</h3>
+                    <p>Insulated outerwear</p>
+                </div>
+                <div class="featured-card animate-on-scroll" style="--delay: 0.2s">
+                    <div class="featured-img" style="background: linear-gradient(135deg, #005F73, #C0C0C0)"></div>
+                    <h3>Glacier Knits</h3>
+                    <p>Merino wool collection</p>
+                </div>
+                <div class="featured-card animate-on-scroll" style="--delay: 0.3s">
+                    <div class="featured-img" style="background: linear-gradient(135deg, #C0C0C0, #B0E0E6)"></div>
+                    <h3>Tundra Base</h3>
+                    <p>Thermal base layers</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products" id="products">
+        <div class="container">
+            <div class="ice-line"></div>
+            <h2 class="section-title animate-on-scroll">Shop <span class="ice-text">Collection</span></h2>
+            <p class="section-desc animate-on-scroll">Cold-weather gear that doesn't compromise on style</p>
+            <div class="products-grid">
+                <!-- Product 1 -->
+                <div class="product-card animate-on-scroll" style="--delay: 0.1s">
+                    <div class="product-image" style="background-image: url('src/img1.jpeg'); background-size: cover; background-position: center;">
+                        <div class="product-badge">New</div>
+                        <div class="frost-crystal"></div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Arctic Parka</h3>
+                        <p class="product-price">$349.00</p>
+                        <div class="color-selector">
+                            <span class="color-dot active" style="background: #005F73" data-color="Teal"></span>
+                            <span class="color-dot" style="background: #B0E0E6" data-color="Ice Blue"></span>
+                            <span class="color-dot" style="background: #2F2F2F" data-color="Charcoal"></span>
+                            <span class="color-dot" style="background: #C0C0C0" data-color="Silver"></span>
+                        </div>
+                        <div class="size-selector">
+                            <button class="size-btn" data-size="XS">XS</button>
+                            <button class="size-btn" data-size="S">S</button>
+                            <button class="size-btn active" data-size="M">M</button>
+                            <button class="size-btn" data-size="L">L</button>
+                            <button class="size-btn" data-size="XL">XL</button>
+                            <button class="size-btn" data-size="XXL">XXL</button>
+                        </div>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="product-card animate-on-scroll" style="--delay: 0.2s">
+                    <div class="product-image" style="background-image: url('src/img2.jpeg'); background-size: cover; background-position: center;">
+                        <div class="frost-crystal"></div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Glacier Wool Sweater</h3>
+                        <p class="product-price">$195.00</p>
+                        <div class="color-selector">
+                            <span class="color-dot active" style="background: #C0C0C0" data-color="Silver"></span>
+                            <span class="color-dot" style="background: #FFFFF0" data-color="Ivory"></span>
+                            <span class="color-dot" style="background: #005F73" data-color="Teal"></span>
+                            <span class="color-dot" style="background: #2F2F2F" data-color="Charcoal"></span>
+                        </div>
+                        <div class="size-selector">
+                            <button class="size-btn" data-size="XS">XS</button>
+                            <button class="size-btn active" data-size="S">S</button>
+                            <button class="size-btn" data-size="M">M</button>
+                            <button class="size-btn" data-size="L">L</button>
+                            <button class="size-btn" data-size="XL">XL</button>
+                            <button class="size-btn" data-size="XXL">XXL</button>
+                        </div>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="product-card animate-on-scroll" style="--delay: 0.3s">
+                    <div class="product-image" style="background-image: url('src/img3.jpeg'); background-size: cover; background-position: center;">
+                        <div class="product-badge">Bestseller</div>
+                        <div class="frost-crystal"></div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Snowdrift Vest</h3>
+                        <p class="product-price">$165.00</p>
+                        <div class="color-selector">
+                            <span class="color-dot active" style="background: #FAFAFA; border: 1px solid #ddd" data-color="White"></span>
+                            <span class="color-dot" style="background: #B0E0E6" data-color="Ice"></span>
+                            <span class="color-dot" style="background: #005F73" data-color="Teal"></span>
+                            <span class="color-dot" style="background: #000" data-color="Black"></span>
+                        </div>
+                        <div class="size-selector">
+                            <button class="size-btn" data-size="XS">XS</button>
+                            <button class="size-btn" data-size="S">S</button>
+                            <button class="size-btn" data-size="M">M</button>
+                            <button class="size-btn active" data-size="L">L</button>
+                            <button class="size-btn" data-size="XL">XL</button>
+                            <button class="size-btn" data-size="XXL">XXL</button>
+                        </div>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- Product 4 -->
+                <div class="product-card animate-on-scroll" style="--delay: 0.4s">
+                    <div class="product-image" style="background-image: url('src/img4.jpeg'); background-size: cover; background-position: center;">
+                        <div class="frost-crystal"></div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Blizzard Shell Jacket</h3>
+                        <p class="product-price">$289.00</p>
+                        <div class="color-selector">
+                            <span class="color-dot active" style="background: #005F73" data-color="Deep Teal"></span>
+                            <span class="color-dot" style="background: #000" data-color="Black"></span>
+                            <span class="color-dot" style="background: #C0C0C0" data-color="Silver"></span>
+                            <span class="color-dot" style="background: #8B0000" data-color="Crimson"></span>
+                        </div>
+                        <div class="size-selector">
+                            <button class="size-btn" data-size="XS">XS</button>
+                            <button class="size-btn" data-size="S">S</button>
+                            <button class="size-btn active" data-size="M">M</button>
+                            <button class="size-btn" data-size="L">L</button>
+                            <button class="size-btn" data-size="XL">XL</button>
+                            <button class="size-btn" data-size="XXL">XXL</button>
+                        </div>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- Product 5 -->
+                <div class="product-card animate-on-scroll" style="--delay: 0.5s">
+                    <div class="product-image" style="background-image: url('src/img5.jpeg'); background-size: cover; background-position: center;">
+                        <div class="product-badge">Limited</div>
+                        <div class="frost-crystal"></div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Permafrost Cargo Pants</h3>
+                        <p class="product-price">$175.00</p>
+                        <div class="color-selector">
+                            <span class="color-dot active" style="background: #708090" data-color="Slate"></span>
+                            <span class="color-dot" style="background: #2F2F2F" data-color="Dark"></span>
+                            <span class="color-dot" style="background: #556B2F" data-color="Olive"></span>
+                            <span class="color-dot" style="background: #C0C0C0" data-color="Silver"></span>
+                        </div>
+                        <div class="size-selector">
+                            <button class="size-btn" data-size="XS">XS</button>
+                            <button class="size-btn" data-size="S">S</button>
+                            <button class="size-btn" data-size="M">M</button>
+                            <button class="size-btn" data-size="L">L</button>
+                            <button class="size-btn active" data-size="XL">XL</button>
+                            <button class="size-btn" data-size="XXL">XXL</button>
+                        </div>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- Product 6 -->
+                <div class="product-card animate-on-scroll" style="--delay: 0.6s">
+                    <div class="product-image" style="background-image: url('src/img6.jpeg'); background-size: cover; background-position: center;">
+                        <div class="frost-crystal"></div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Tundra Thermal Hoodie</h3>
+                        <p class="product-price">$145.00</p>
+                        <div class="color-selector">
+                            <span class="color-dot active" style="background: #B0E0E6" data-color="Ice Blue"></span>
+                            <span class="color-dot" style="background: #FAFAFA; border: 1px solid #ddd" data-color="White"></span>
+                            <span class="color-dot" style="background: #005F73" data-color="Teal"></span>
+                            <span class="color-dot" style="background: #2F2F2F" data-color="Charcoal"></span>
+                        </div>
+                        <div class="size-selector">
+                            <button class="size-btn" data-size="XS">XS</button>
+                            <button class="size-btn" data-size="S">S</button>
+                            <button class="size-btn active" data-size="M">M</button>
+                            <button class="size-btn" data-size="L">L</button>
+                            <button class="size-btn" data-size="XL">XL</button>
+                            <button class="size-btn" data-size="XXL">XXL</button>
+                        </div>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image animate-on-scroll">
+                    <div class="about-img-placeholder" style="background-image: url('src/img1.jpeg'); background-size: cover; background-position: center;"></div>
+                </div>
+                <div class="about-content animate-on-scroll" style="--delay: 0.2s">
+                    <div class="ice-line left"></div>
+                    <h2 class="section-title left">The <span class="ice-text">FROST</span> Story</h2>
+                    <p>Born in the Norwegian fjords, FROST was created for those who refuse to let winter slow them down. Our garments merge cutting-edge thermal technology with Scandinavian minimalism.</p>
+                    <p>Every FROST piece is tested in sub-zero conditions and designed to perform from the summit to the city street, ensuring you never have to choose between warmth and style.</p>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <span class="stat-number">-40°C</span>
+                            <span class="stat-label">Tested</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">100%</span>
+                            <span class="stat-label">Recycled Fill</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">5yr</span>
+                            <span class="stat-label">Warranty</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3 class="footer-logo">FROST</h3>
+                    <p>Premium arctic fashion for the modern adventurer. Engineered for cold. Designed for life.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Navigate</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#featured">Featured</a></li>
+                        <li><a href="#products">Shop</a></li>
+                        <li><a href="#about">Story</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">Shipping & Returns</a></li>
+                        <li><a href="#">Size Guide</a></li>
+                        <li><a href="#">Care Instructions</a></li>
+                        <li><a href="#">Warranty</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Stay Updated</h4>
+                    <p>Get early access to new drops and exclusive offers.</p>
+                    <div class="newsletter">
+                        <input type="email" placeholder="Your email">
+                        <button>Subscribe</button>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 FROST. All rights reserved. Stay cold. Stay bold.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
